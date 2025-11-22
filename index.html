@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./imgs/logo.png" type="image/x-icon">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Yummy</title>
+</head>
+
+<body class="bg-black">
+    <section>
+        <div class="container w-75" id="searchContainer">
+
+        </div>
+    </section>
+    <section
+        class="loading-screen position-fixed fixed-top bg-black min-vh-100  d-none justify-content-center align-items-center ">
+        <span class="loading-icon fa fa-spinner fa-spin fa-4x text-white"></span>
+    </section>
+
+
+
+
+
+
+
+
+    <section class="side-menu  position-fixed top-0  bg-black d-flex min-vh-100 z-2" id="nav">
+        <div class="nav-content position-relative bg-black" id="nav-content">
+            <div class=" p-4 d-flex text-white flex-column justify-content-between vh-100">
+                <nav class="text-capitalize ">
+                    <li class="position-relative"><a href="#search" id="displaySearchInputs">search</a></li>
+                    <li class="position-relative"><a href="#categories" onclick="getMealsByCategories()">categories</a>
+                    </li>
+                    <li class="position-relative"><a href="#area" onclick="getMealsByArea()">area</a></li>
+                    <li class="position-relative"><a href="#ingredients"
+                            onclick="getMealsByIngredients()">ingredients</a></li>
+                    <li class="position-relative"><a href="#contact" onclick="contactForm()">contact us</a></li>
+
+                </nav>
+                <div>
+                    <ul class="d-flex gap-1">
+                        <li><span class="fa-brands fa-facebook"></span></li>
+                        <li><span class="fa-brands fa-twitter"></span></li>
+                        <li><span class="fa-solid fa-globe"></span></li>
+                    </ul>
+                    <p class="">Copyright © 2019 Omar Fesal All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+        <ul
+            class="menu-controller position-relative bg-white d-flex flex-column justify-content-between py-3 px-1 text-center">
+            <li><a href="#"><img src="./imgs/logo.png" alt="logo"></a></li>
+            <li class="menu-controller-icon" id="openCloseTap">
+                <span class="fa-solid fa-bars fs-2" id="menuIcon"></span>
+            </li>
+
+            <div>
+                <li><span class="fa-solid fa-globe"></span></li>
+                <li><span class="fa-solid fa-share-nodes"></span></li>
+            </div>
+        </ul>
+    </section>
+
+    <section>
+        <div class="container p-4">
+            <div class="row g-4" id="dataRow">
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
